@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --dark-900: #0a0a0f;
+  --dark-800: #12121a;
+  --dark-700: #1a1a24;
+  --dark-600: #24242f;
+  --dark-500: #2e2e3a;
+}
+
+@theme inline {
+  --color-dark-900: #0a0a0f;
+  --color-dark-800: #12121a;
+  --color-dark-700: #1a1a24;
+  --color-dark-600: #24242f;
+  --color-dark-500: #2e2e3a;
+}
+
+body {
+  background: var(--dark-900);
+  color: #e5e7eb;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--dark-700);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f4a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4f4f5a;
+}
+
+/* Status pulse animation */
+.status-pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* Drag and drop styles */
+.dragging {
+  opacity: 0.5;
+}
+
+.drop-target {
+  border: 2px dashed #6366f1;
+}
+
+/* Agent movement */
+.duration-2000 {
+  transition-duration: 2000ms;
+}
+
+/* Walking animation */
+@keyframes legMove {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(20deg); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+
+.animate-walk {
+  animation: bounce 0.4s steps(2) infinite;
+}
