@@ -1,7 +1,7 @@
 // Activity logging utility for Mission Control
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'process.env.NEXT_PUBLIC_API_URL';
-const API_KEY = process.env.NEXT_PUBLIC_API_KEY || 'mission-control-2024';
+const API_KEY = process.env.NEXT_PUBLIC_API_KEY || 'your-api-key-here';
 
 export interface ActivityLogData {
   event_type: string;
